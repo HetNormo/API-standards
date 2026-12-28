@@ -45,6 +45,11 @@ nav {
     margin-top: 10px;
 }
 
+/** This tells the browser to leave 80 pixels of space above the target when scrolling to an anchor. **/
+html {
+    scroll-padding-top: 80px;
+}
+
 /** Customized class for decisions. **/
 .boxed pre {
     padding: 10px;
@@ -68,9 +73,9 @@ section {
     font-size: 14px;
 }
 
-/** **/
+/** No summary, but the explanation, rationale and exception conditions **/
 summary {
-    background: silver;
+    background: #EEEEEE;
     list-style-position: outside;
     font-style: italic;
     font-size: smaller;
